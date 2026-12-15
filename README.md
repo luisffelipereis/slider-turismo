@@ -4,7 +4,7 @@ Projeto de um slider interativo desenvolvido com **HTML, CSS e JavaScript**, cri
 
 ## 🌐 Acesse o projeto
 
-🔗 **Link do site:** [https://luisfelipereis205.github.io/slider-turismo/]
+🔗 **Link do site:** [https://slider-turismo.vercel.app/]
 
 ## 📸 Sobre o projeto
 
